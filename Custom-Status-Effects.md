@@ -27,6 +27,6 @@
 
 ## 🔗 Quick Links
 
-* **[← Back to Home](https://github.com)**
-* **[Report a Bug](https://github.com)**
+* **[← Back to Home](https://github.com/SeaSerpant1040/Severance-Mod)**
+* **[Report a Bug](https://github.com/SeaSerpant1040/Severance-Mod/blob/main/.github/ISSUE_TEMPLATE/bug_report.md)**
 * **[GitHub Releases](https://github.com)**
