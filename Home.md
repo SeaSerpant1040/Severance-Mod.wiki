@@ -29,6 +29,4 @@ Use this guide to master the dark arts of soul-binding, imprison rivals atop sky
 
 ## 🔗 Quick Links
 
-* **[Download on Modrinth](https://modrinth.com/project/severance)**
-* **[Report a Bug or Issue](../../issues/new?template=bug_report.md)**
-* **[GitHub Releases](https://github.com)**
+**[📥 Download on Modrinth](https://modrinth.com/project/severance) &nbsp;•&nbsp; [🐛 Report a Bug](../../issues/new?template=bug_report.md) &nbsp;•&nbsp; [📜 Credits](./CREDITS.md) &nbsp;•&nbsp; [⚖️ License](./LICENSE.md)**
